@@ -5,7 +5,7 @@
 
 - **主人公**：张雨鑫（GitHub：[@fuqiuluo](https://github.com/fuqiuluo)）
 - **当前状态**：长沙市中心医院 · 急诊 ICU（ECMO 维持生命中）
-- **最近更新**：2026-11-28
+- **最近更新**：2026-11-29
 
  **[点击前往轻松筹官方项目页捐助 / 转发](https://m.qsmutual.com/fund/detail?godeviceid=1a18595fa8810b-0a7375e545b25a-5e10390e-6546a-1a18595fa89aee&parent_share_no=1a21760412ec6e-0b3704e0b02da7-2d3f5049-6546a-1a21760412ff52&platform=wechat&level=1&share_no=1a2177fbf98ed5-07be17fa7c0156-2d3f5049-6546a-1a2177fbf99f08&sharecount=1&bi_cf=share.link.weiai&shareto=2&ptype=1&shareuuid=6bf9c493-588b-4b7a-a6ed-4659eff3f4f9&projuuid=707d9690-2f56-4e1b-adb1-84b862e94c5b)**
 
@@ -50,7 +50,7 @@
 ---
 
 ## 进展记录
-
+- **2026-11-28**：陈媛美（fuqiuluo母亲）更新轻松筹动态：感谢各路朋友相助，目前患者仍在使用ecmo ，生命体征情况稳定，心脏功能未进一步恶化缓慢恢复中。肝肾等器官损伤在仪器支持下正在恢复，脑部情况指标还需生命情况稳定后评估及治疗。 患者目前每日费用约2w多没有医保，后续还需持续监护疗养康复治疗
 - **2026-11-28**：经fuqiuluo现实朋友转告：目前主要是脑部问题，其他器官恢复预期存在，各方面指标比较严重；醒过来的概率较低，各方面指标比较严重...
 - **2026-11-27**：经fuqiuluo现实朋友转告：今天医生说脑血流少了；脑水肿在加剧（原话）
 - **2026-11-27**：建立本仓库同步情况（[@PangBaiWork](https://github.com/PangBaiWork) 为 fuqiuluo 合租舍友）
